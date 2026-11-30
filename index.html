@@ -45,6 +45,7 @@ h1,h2,h3{overflow-wrap:break-word}
 .nav-mob summary::-webkit-details-marker{display:none}
 .nav-mob details[open] summary{background:#F2F0EB;color:#0B0B0C}.nav-mob details[open] summary path{stroke:#0B0B0C}
 @media (max-width:960px){.nav-desk{display:none!important}.nav-mob{display:flex!important}}
+@media (max-width:640px){.qs-rest{grid-column:1 / -1!important}}
 @media (max-width:600px){.wrap{padding-left:20px!important;padding-right:20px!important}.sec{padding-top:72px!important;padding-bottom:72px!important}.card{padding:22px!important}}
 @media (max-width:440px){.logo-img{height:30px!important}.gbox{padding:28px 12px!important}}
 </style>
@@ -224,6 +225,19 @@ h1,h2,h3{overflow-wrap:break-word}
 <p style="margin: 0 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.2em; color: var(--accent); text-transform: uppercase">Packages</p>
 <h2 style="margin: 0 0 16px; font-family: 'Big Shoulders Display', sans-serif; font-weight: 900; font-size: clamp(44px, 7vw, 104px); line-height: 0.9; text-transform: uppercase">Build sheets.</h2>
 <p style="margin: 0 0 48px; max-width: 560px; font-size: 17px; line-height: 1.55; color: #CFCDC8">Priced around outcomes, not hours. Every project is quoted to your brief before anything starts.</p>
+<article id="sheet-quick" style="scroll-margin-top: 96px; margin-bottom: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px">
+<div style="background: #F2F0EB; color: #0B0B0C; padding: 22px 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px">
+<div style="display: flex; justify-content: space-between; gap: 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.14em"><span>SHEET 00</span><span>ONE HOUR</span></div>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 900; font-size: clamp(34px, 3vw, 40px); line-height: 0.95; text-transform: uppercase">Quick Shift</h3>
+</div>
+<div class="qs-rest" style="grid-column: 2 / -1; min-width: 0; border: 2px solid #F2F0EB; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 40px">
+<p style="margin: 0; flex: 1 1 260px; font-size: 16px; line-height: 1.5; color: #CFCDC8">A one-hour shoot for when you need new content fast. The easiest way to try SHIFT.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px 24px; font-family: 'JetBrains Mono', monospace; font-size: 14px; letter-spacing: 0.04em">
+<li><span style="color: var(--accent)">+</span> 1-hour shoot</li><li><span style="color: var(--accent)">+</span> 10 edited photos</li><li><span style="color: var(--accent)">+</span> 1 reel (30s)</li>
+</ul>
+<a href="#contact" style="white-space: nowrap; color: var(--accent); font-family: 'JetBrains Mono', monospace; font-size: 16px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; padding: 10px 0">Enquire &gt;</a>
+</div>
+</article>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px">
 <article id="sheet-content" style="scroll-margin-top: 96px; background: #F2F0EB; color: #0B0B0C; display: flex; flex-direction: column">
 <div style="display: flex; justify-content: space-between; padding: 18px 24px; border-bottom: 2px solid #0B0B0C; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.14em"><span>SHEET 01</span><span>ONE-OFF</span></div>
@@ -340,7 +354,7 @@ h1,h2,h3{overflow-wrap:break-word}
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px"><label for="f-email" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: #9A9893">EMAIL</label><input id="f-email" name="email" required type="email" style="background: #151517; border: 1px solid #3A3A3F; color: #F2F0EB; padding: 14px; font-size: 16px"></div>
 <div style="display: flex; flex-direction: column; gap: 8px"><label for="f-need" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: #9A9893">WHAT DO YOU NEED?</label>
-<select id="f-need" name="need" style="background: #151517; border: 1px solid #3A3A3F; color: #F2F0EB; padding: 14px; font-size: 16px"><option>Content Session (photo and video)</option><option>Launch Control (one-page website)</option><option>Creative Partnership (monthly)</option><option>Digital Experience (website)</option><option>The full build</option><option>Something else</option><option>Not sure yet</option></select></div>
+<select id="f-need" name="need" style="background: #151517; border: 1px solid #3A3A3F; color: #F2F0EB; padding: 14px; font-size: 16px"><option>Quick Shift (1-hour shoot)</option><option>Content Session (photo and video)</option><option>Launch Control (one-page website)</option><option>Creative Partnership (monthly)</option><option>Digital Experience (website)</option><option>The full build</option><option>Something else</option><option>Not sure yet</option></select></div>
 <div style="display: flex; flex-direction: column; gap: 8px"><label for="f-msg" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: #9A9893">TELL US ABOUT YOUR BUSINESS</label><textarea id="f-msg" name="message" rows="4" style="background: #151517; border: 1px solid #3A3A3F; color: #F2F0EB; padding: 14px; font-size: 16px; resize: vertical"></textarea></div>
 <button type="submit" style="background: var(--accent); color: #0B0B0C; border: 0; padding: 18px 24px; font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 15px; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; min-height: 56px">Send it &gt;</button>
 </form>
@@ -363,7 +377,7 @@ h1,h2,h3{overflow-wrap:break-word}
 <script>
 (function(){
 var DATA = {
-      '1': { label: '1', name: 'SHIFT Visuals', cta: 'Start with a Content Session', href: '#sheet-content',  status: 'AVAILABLE NOW', live: true, desc: 'Photography and video that shows the quality of your work the way customers see it in person. Planned with care, shot by someone who knows cars.', items: ['Vehicle and build photography', 'Business and team photography', 'Promo videos and walkarounds', 'Short-form reels for social', 'Project and build documentation', 'Brand storytelling content', 'Car meets, events and motorsport'] },
+      '1': { label: '1', name: 'SHIFT Visuals', cta: 'Start with a Content Session', href: '#sheet-content', cta2: 'Need it quick? Quick Shift', href2: '#sheet-quick',  status: 'AVAILABLE NOW', live: true, desc: 'Photography and video that shows the quality of your work the way customers see it in person. Planned with care, shot by someone who knows cars.', items: ['Vehicle and build photography', 'Business and team photography', 'Promo videos and walkarounds', 'Short-form reels for social', 'Project and build documentation', 'Brand storytelling content', 'Car meets, events and motorsport'] },
       '2': { label: '2', name: 'SHIFT Digital', cta: 'Start with Launch Control', href: '#sheet-launch', cta2: 'Bigger build? Digital Experience', href2: '#sheet-experience',  status: 'AVAILABLE NOW', live: true, desc: 'Websites built on real UX thinking, designed around how your customers decide, enquire and book. Fast, clear and easy to look after.', items: ['Small business websites', 'One-page websites (Launch Control)', 'Website redesigns', 'Landing pages', 'UX and usability improvements', 'Structure and navigation', 'Enquiry forms and customer journeys', 'Website care and content updates'] },
       '3': { label: '3', name: 'SHIFT Social', cta: 'Start with a Creative Partnership', href: '#sheet-partnership',  status: 'AVAILABLE NOW', live: true, desc: 'Social content planned and produced for your channels, so your feed stays consistent and actually looks like your business.', items: ['Reels and short-form video', 'Social-ready photo sets', 'Content planning and calendars', 'Captions and copywriting', 'Scheduling and publishing'] },
       '4': { label: '4', name: 'SHIFT Growth', cta: 'Enquire about Growth', href: '#contact',  status: 'BY ENQUIRY', live: false, desc: 'Strategy, campaigns and reporting for businesses ready to grow their reach. Scoped case by case, so tell us what you have in mind.', items: ['Social media strategy', 'Campaign planning and development', 'Brand storytelling', 'Performance and engagement reporting'] },
